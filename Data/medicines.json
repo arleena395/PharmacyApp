@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol",
+    "Notes": "Fever Medicine",
+    "ExpiryDate": "2026-08-27T00:00:00",
+    "Quantity": 5,
+    "Price": 27,
+    "Brand": "Pharma"
+  },
+  {
+    "Id": 2,
+    "FullName": "Dolo 650",
+    "Notes": "Fever tablet",
+    "ExpiryDate": "2026-06-10T00:00:00",
+    "Quantity": 15,
+    "Price": 30,
+    "Brand": "Pharma"
+  }
+]

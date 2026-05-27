@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "aJWh/0FYLFL4wUCPkJBnkdw3aKkXCxiA/DLgi61fF1U=",
+  "Source": "Pharmacy",
+  "BasePath": "_content/Pharmacy",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Pharmacy\\wwwroot",
+      "Source": "Pharmacy",
+      "ContentRoot": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/Pharmacy",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\app.js",
+      "SourceId": "Pharmacy",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/Pharmacy",
+      "RelativePath": "app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
+    {
+      "Identity": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\index.html",
+      "SourceId": "Pharmacy",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/Pharmacy",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\styles.css",
+      "SourceId": "Pharmacy",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\mogil\\Pharmacy\\wwwroot\\",
+      "BasePath": "_content/Pharmacy",
+      "RelativePath": "styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\styles.css"
+    }
+  ]
+}
